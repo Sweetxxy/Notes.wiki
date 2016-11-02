@@ -1,4 +1,6 @@
 ##用Git将本地代码上传至Github
+
+#####首次上传
 1.建立git仓库 
 cd到你的本地项目根目录下（或者直接找到根目录，右击Git Bash here），执行git命令
 
@@ -42,4 +44,17 @@ cd到你的本地项目根目录下（或者直接找到根目录，右击Git Ba
 
 执行完后，如果没有异常，等待执行完就上传成功了，中间可能会让你输入Username和Password，你只要输入github的账号和密码就行了
 
+####更新代码
+1.cd到你的本地项目根目录下（或者直接找到根目录，右击Git Bash here）
 
+2.添加项目的所有文件
+
+`git add .`
+
+3.检测文件改动并提交改动注释
+
+`git commit -m "commits"`
+
+4.上传代码到github远程仓库
+
+`git push -u origin master`
